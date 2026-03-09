@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BetSquad | Premium Football Performance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00E5FF",
+                        "premium-gold": "#FFD700",
+                        "background-dark": "#0A0D12",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .glass-card {
+            @apply bg-white/[0.03] backdrop-blur-[10px] border border-white/[0.05];
+        }
+        .stadium-gradient {
+            background: radial-gradient(circle at top, rgba(0, 229, 255, 0.12) 0%, rgba(10, 13, 18, 1) 75%);
+        }
+        @keyframes pulse-cyan {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(1.1); }
+        }
+        .animate-pulse-cyan {
+            animation: pulse-cyan 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+    </style>
+</head>
+<body class="bg-background-dark font-display text-slate-100 min-h-screen selection:bg-primary selection:text-background-dark">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden stadium-gradient">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-white/10 px-6 py-4 lg:px-20">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-primary">
+<div class="size-8">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 4H17.3334V17.3334H30.6666V30.6666H44V44H4V4Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-slate-100 text-xl font-black leading-tight tracking-tight uppercase">BETSQUAD</h2>
+</div>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-slate-100 border-b-2 border-primary text-sm font-medium transition-colors pb-1" href="#">Dashboard</a>
+<a class="text-slate-400 hover:text-primary text-sm font-medium transition-colors" href="#">Matches</a>
+<a class="text-slate-400 hover:text-primary text-sm font-medium transition-colors" href="#">Leagues</a>
+<a class="text-slate-400 hover:text-primary text-sm font-medium transition-colors" href="#">Marketplace</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2 bg-gradient-to-r from-premium-gold to-yellow-700 px-4 py-1.5 rounded-full border border-yellow-300/30 shadow-[0_0_15px_rgba(255,215,0,0.3)]">
+<span class="material-symbols-outlined text-sm font-bold text-background-dark">military_tech</span>
+<span class="text-background-dark text-xs font-black tracking-wider uppercase">IQ: 145</span>
+</div>
+<div class="flex items-center gap-2 bg-white/5 border border-white/10 px-4 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-sm text-primary">account_balance_wallet</span>
+<span class="text-slate-100 text-sm font-bold">$1,450.00</span>
+</div>
+<div class="flex gap-2">
+<button class="p-2 bg-white/5 hover:bg-white/10 rounded-lg text-slate-100 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+<div class="h-10 w-10 rounded-full border-2 border-primary overflow-hidden">
+<img alt="User Avatar" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBldrEKlLmHIH6SeWyP3rCg4LRePJO9Z4zwUID3CsikxmogW9Ppm0IfIYVMeK1gQADVZIqwVYnYw-csNovjELsj4QylRsY7H75bqwPNlaq7S0KC-k7kXbe4ESNtlOmxAnABj65S1amol6iA1z38veTqx0C8sSehbOUNRaQBXN22wZ726znoAvTAKAPMGSHWNm7a_FqADBgiFjvdKtK-2BvVftMkIO4qFMepXaZT_fPSek7cuBJoXYzGeMMrFDKdLcygKbiCVoBAiJY"/>
+</div>
+</div>
+</header>
+<main class="flex-1 px-6 py-8 lg:px-20 max-w-7xl mx-auto w-full">
+<div class="flex flex-col md:flex-row justify-between items-end gap-6 mb-12">
+<div class="space-y-2">
+<h1 class="text-slate-100 text-5xl font-black tracking-tight">Good evening, <span class="text-primary drop-shadow-[0_0_10px_rgba(0,229,255,0.4)]">Captain</span></h1>
+<p class="text-slate-400 text-lg">UCL Matchday is underway. 12 games live. Your squad is ready.</p>
+</div>
+<div class="flex gap-3">
+<button class="glass-card px-6 py-3 rounded-xl text-slate-100 font-bold flex items-center gap-2 hover:bg-white/10 transition-all border border-white/20">
+<span class="material-symbols-outlined">group_add</span>
+                        Challenge Friend
+                    </button>
+<button class="bg-primary hover:bg-primary/90 text-background-dark px-8 py-3 rounded-xl font-black flex items-center gap-2 transition-all shadow-[0_0_20px_rgba(0,229,255,0.4)]">
+<span class="material-symbols-outlined">strategy</span>
+                        BUILD YOUR XI
+                    </button>
+</div>
+</div>
+<div class="mb-12">
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-3">
+<div class="h-2 w-2 rounded-full bg-primary animate-pulse-cyan shadow-[0_0_8px_rgba(0,229,255,1)]"></div>
+<h2 class="text-slate-100 text-2xl font-bold tracking-tight uppercase">Live Now</h2>
+</div>
+<button class="text-primary text-sm font-bold flex items-center gap-1 hover:underline">
+                        View all matches <span class="material-symbols-outlined text-xs">arrow_forward_ios</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="glass-card p-6 rounded-2xl group cursor-pointer hover:border-primary/40 transition-all">
+<div class="flex justify-between items-center mb-6">
+<span class="bg-primary/10 text-primary text-[10px] font-black px-2 py-0.5 rounded border border-primary/20 uppercase tracking-widest animate-pulse">Live 65'</span>
+<span class="text-slate-500 text-xs font-medium uppercase tracking-widest">Champions League</span>
+</div>
+<div class="flex items-center justify-between gap-4 mb-8">
+<div class="flex flex-col items-center gap-3 flex-1">
+<div class="h-16 w-16 flex items-center justify-center p-2 rounded-full bg-white/5 border border-white/10 group-hover:scale-110 transition-transform">
+<img class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0iK8vF2CTya4x_rG4pU6BQqNbsduVN8UNQb00BLUyOAcF3fYxGMNlXVewjYGnS6Lq0EQ40PA0FZLTPtKOr99aOluSieakbrQiI1ALgaFXwfo6wkDgZJGM6rro_OxA5c0QQbJppdbIChY1p6vIIJCRP2hIAKKEtrNQL69gibWuSqIa2M--ufxJS0RnpvEUIOh5DsHU7uuWkm2UFTbwCpFmZpB5PwZ02ob1QgT6T9qw4f7OZz3OTtqcXcYgayKmawpAxc7IhPwcD0w"/>
+</div>
+<span class="text-slate-100 text-sm font-bold">R. Madrid</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="text-4xl font-black text-slate-100 tracking-tighter">2 - 1</span>
+<div class="bg-primary/20 text-primary px-2 py-0.5 rounded text-[10px] font-bold">UCL Quarters</div>
+</div>
+<div class="flex flex-col items-center gap-3 flex-1">
+<div class="h-16 w-16 flex items-center justify-center p-2 rounded-full bg-white/5 border border-white/10 group-hover:scale-110 transition-transform">
+<img class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqXSR9M8JuijMljQALxGYr_hdv6UAF1Kud09WxfDfKuClBJWDO0go8Z3vNESQABAGLYJfiGFufL1hw9R2HIIjFiUDm6XXG7gmEfb0lWKz4IYnO7f07zQLiWCnIqIFcq7L3XBWKwBJaNW84wf3ow7_kX3rVQ3APSJqL2LnxkPcRHdBUza3SgEPd91T6A8-gRwk8WXAlFXw2MNfQKaGddDaiV-I3ASIQyRu61X_IRsyNKuA7Ggc-raCbPhH5pVbgs754ANNTLbdn9vc"/>
+</div>
+<span class="text-slate-100 text-sm font-bold">Man City</span>
+</div>
+</div>
+<div class="border-t border-white/5 pt-4 flex justify-between items-center">
+<div class="flex flex-col">
+<span class="text-slate-500 text-[10px] font-bold uppercase tracking-widest">Prize Pool</span>
+<span class="text-primary text-lg font-black leading-tight">$15,000</span>
+</div>
+<div class="flex -space-x-2">
+<div class="h-7 w-7 rounded-full border-2 border-background-dark bg-slate-800"></div>
+<div class="h-7 w-7 rounded-full border-2 border-background-dark bg-slate-700"></div>
+<div class="h-7 w-7 rounded-full border-2 border-background-dark bg-slate-600 flex items-center justify-center text-[8px] font-black">+4k</div>
+</div>
+</div>
+</div>
+<div class="glass-card p-6 rounded-2xl group cursor-pointer hover:border-primary/40 transition-all">
+<div class="flex justify-between items-center mb-6">
+<span class="bg-primary/10 text-primary text-[10px] font-black px-2 py-0.5 rounded border border-primary/20 uppercase tracking-widest animate-pulse">Live 12'</span>
+<span class="text-slate-500 text-xs font-medium uppercase tracking-widest">Bundesliga</span>
+</div>
+<div class="flex items-center justify-between gap-4 mb-8">
+<div class="flex flex-col items-center gap-3 flex-1">
+<div class="h-16 w-16 flex items-center justify-center p-2 rounded-full bg-white/5 border border-white/10 group-hover:scale-110 transition-transform">
+<img class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRJ8xQ9-rcdxANw3a_dmHiqt2iUwnRaH5_lNpZ62RuymycVbPYugc8aDec2U5w9fr6_GYBk1WekGMuQEDhgTsTmf6tOFnQmzNAxcqWafCW1T3KI7KRC4Q8rX5stDUVDccORLKrl68ne0ikO61G3IQBVFgQZ20QNAu5v3uoLYUjBZGnQQT2ORP5vUS_FPxGg8GyYifGzBtZ7xWr8jASxfrUYJbblwJxlknLO0PWJlb4iZp1KXSAtz2v4C7DEXqPrOXmfXYKRlmuBvo"/>
+</div>
+<span class="text-slate-100 text-sm font-bold">Bayern</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="text-4xl font-black text-slate-100 tracking-tighter">0 - 0</span>
+<div class="bg-primary/20 text-primary px-2 py-0.5 rounded text-[10px] font-bold">Der Klassiker</div>
+</div>
+<div class="flex flex-col items-center gap-3 flex-1">
+<div class="h-16 w-16 flex items-center justify-center p-2 rounded-full bg-white/5 border border-white/10 group-hover:scale-110 transition-transform">
+<img class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVE0IYIbZ2-p4Twco1W88_mahhKyAPHINOS0hXslD5pWyl0j358Asz-Q_ipVtZ_7kXGIAU83UueuCflYXCxed0CAgosjb7wg8uZoKpKcdqD9ZWWMHa59scsmn3VQBKsZ4bnvUo3O_2G5_HbdjljFDWn-caKVHinpScdKaXEnwaiFp4-ASsAAPuaxEcwYH60KgGGQ5ENpLldouP1qA-Z1aepj9IOHgkCulCzSZzVBzvOiimmYX08RJp-WnOX1jANAp2YqDpklIRaGc"/>
+</div>
+<span class="text-slate-100 text-sm font-bold">Dortmund</span>
+</div>
+</div>
+<div class="border-t border-white/5 pt-4 flex justify-between items-center">
+<div class="flex flex-col">
+<span class="text-slate-500 text-[10px] font-bold uppercase tracking-widest">Prize Pool</span>
+<span class="text-primary text-lg font-black leading-tight">$8,250</span>
+</div>
+<div class="flex -space-x-2">
+<div class="h-7 w-7 rounded-full border-2 border-background-dark bg-slate-800"></div>
+<div class="h-7 w-7 rounded-full border-2 border-background-dark bg-slate-700"></div>
+<div class="h-7 w-7 rounded-full border-2 border-background-dark bg-slate-600 flex items-center justify-center text-[8px] font-black">+2k</div>
+</div>
+</div>
+</div>
+<div class="glass-card p-6 rounded-2xl group cursor-pointer hover:border-primary/40 transition-all">
+<div class="flex justify-between items-center mb-6">
+<span class="bg-primary/10 text-primary text-[10px] font-black px-2 py-0.5 rounded border border-primary/20 uppercase tracking-widest animate-pulse">Live 89'</span>
+<span class="text-slate-500 text-xs font-medium uppercase tracking-widest">Premier League</span>
+</div>
+<div class="flex items-center justify-between gap-4 mb-8">
+<div class="flex flex-col items-center gap-3 flex-1">
+<div class="h-16 w-16 flex items-center justify-center p-2 rounded-full bg-white/5 border border-white/10 group-hover:scale-110 transition-transform">
+<img class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfsjTPkuWURVxYXIky6nR-q4QyZFEJtsdED-aVEL58vBAwgKPi8WurQVI42AJK-M_hG9YklI_L0BHrxrfhdq7kYcSvt4ka9FkKYAZ58HHEramqhCXILUd660YtUS9W1cGw0QrMKIOHS3rraHezKAvZ2GWLnqOyM5OnK-qiViRKLZ6MloFOruXPdPSmLHXskPC_pHkfVw0IW7wZdsLM1xW9ijyw4WLn9jwexJ9UfcaSJ3Gn8wwKDh5pjetPGuMQCoCL_ZK0ThjuDPQ"/>
+</div>
+<span class="text-slate-100 text-sm font-bold">Liverpool</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="text-4xl font-black text-slate-100 tracking-tighter">1 - 1</span>
+<div class="bg-primary/20 text-primary px-2 py-0.5 rounded text-[10px] font-bold">Game Week 32</div>
+</div>
+<div class="flex flex-col items-center gap-3 flex-1">
+<div class="h-16 w-16 flex items-center justify-center p-2 rounded-full bg-white/5 border border-white/10 group-hover:scale-110 transition-transform">
+<img class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAigjpSRqZULr6fCFvCbRP6SHg5BEmB-rYlTtta567DF_gz5uZl36x7J9bgB1TMjbqGr-L0UP_d5R5mR-i4W4jIJEuI_kg4fq-Pa4gF7Kiph5R7rBa0ACvn6aF5-doCVG1lnJRa-V48jKr983mNj694ikZ2Z0pLXdPMpSdveftYn7E45lF5rjP0vYp0xr3vBWVkqQkQF27KgHkmxP9JhtH38X8A6zwnYyegJ07m14vZ_XrUbrLtA61D1yAfUsckuopfhaU35UZwItg"/>
+</div>
+<span class="text-slate-100 text-sm font-bold">Arsenal</span>
+</div>
+</div>
+<div class="border-t border-white/5 pt-4 flex justify-between items-center">
+<div class="flex flex-col">
+<span class="text-slate-500 text-[10px] font-bold uppercase tracking-widest">Prize Pool</span>
+<span class="text-primary text-lg font-black leading-tight">$22,500</span>
+</div>
+<div class="flex -space-x-2">
+<div class="h-7 w-7 rounded-full border-2 border-background-dark bg-slate-800"></div>
+<div class="h-7 w-7 rounded-full border-2 border-background-dark bg-slate-700"></div>
+<div class="h-7 w-7 rounded-full border-2 border-background-dark bg-slate-600 flex items-center justify-center text-[8px] font-black">+12k</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 pb-32">
+<div class="glass-card p-8 rounded-3xl relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="text-slate-100 text-2xl font-black mb-2 italic tracking-tighter">TOP PERFORMERS</h3>
+<p class="text-slate-400 text-sm mb-6">Players tracking for a 90+ rating tonight.</p>
+<div class="space-y-4">
+<div class="flex items-center justify-between p-3 bg-white/5 rounded-xl border border-white/5 hover:bg-white/10 transition-colors">
+<div class="flex items-center gap-4">
+<div class="h-12 w-12 rounded-lg bg-slate-800 overflow-hidden">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIkLESu5ssgztTPvHSNDcHlvq1yQ1WKwqBhd3Gl3cB74vTHeYDVZdbdi884YAP0LkDqFTYJJqd9XoipX571W2C8CskNLWV0xGRUlfh3pSelengkeI7UKl-rzILkUK1fgEZxwYR7bQcB_JWhM0EsxBvbyY8dEGGyoEXQ8VtOvKBDKwhimceeK30a1EvnXM-1OG-LwdYouDv0vunUNUy2tqDQm_cS6JvUR3SbbF1ww2zOK3U64hI1Ge0zFI1mFKl9dQepxnYEscno1c"/>
+</div>
+<div>
+<p class="text-slate-100 font-bold">Kevin De Bruyne</p>
+<p class="text-slate-500 text-[10px] font-bold uppercase">Man City • MID</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-primary text-xl font-black italic">94.2</p>
+<p class="text-slate-500 text-[10px] uppercase font-bold tracking-widest">Est Rating</p>
+</div>
+</div>
+<div class="flex items-center justify-between p-3 bg-white/5 rounded-xl border border-white/5 hover:bg-white/10 transition-colors">
+<div class="flex items-center gap-4">
+<div class="h-12 w-12 rounded-lg bg-slate-800 overflow-hidden">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJfvnUhoAitUJ25mQd-FaU1abtmMONZxbI7kj28knviW7l1Q8it0N1E2NSKHNtkBB0On47QXgoUWSunY29Dj4xPo9pAMzMiL8vNv5KmvONPmC0-xX-QoWF4wTOviX6gPDs7zebSlWI4NTeneVNOHK_di7jU2HSWuA1yK23jCZ7PGEf2sr23meHK-nbWE1fH5fukTooyL3R6uPOhp-IGgpTgdIdR5H04tQpIShyy4ZTyi8pYGKMXtdVOjmb7vkFjV34LanlhlkbnEk"/>
+</div>
+<div>
+<p class="text-slate-100 font-bold">Jude Bellingham</p>
+<p class="text-slate-500 text-[10px] font-bold uppercase">R. Madrid • MID</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-primary text-xl font-black italic">91.8</p>
+<p class="text-slate-500 text-[10px] uppercase font-bold tracking-widest">Est Rating</p>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute -right-10 -bottom-10 opacity-10">
+<span class="material-symbols-outlined text-[160px] text-primary">analytics</span>
+</div>
+</div>
+<div class="glass-card p-8 rounded-3xl bg-gradient-to-br from-primary/10 to-transparent border-primary/20">
+<div class="flex flex-col h-full justify-between">
+<div>
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-premium-gold">military_tech</span>
+<h3 class="text-slate-100 text-2xl font-black tracking-tight uppercase">Upcoming Challenges</h3>
+</div>
+<p class="text-slate-400 mb-6">Join the Weekend Warriors League. Entry fee $50. Prize Pool $10,000.</p>
+<div class="flex items-center gap-8 mb-8">
+<div class="flex flex-col">
+<span class="text-slate-500 text-[10px] font-black uppercase tracking-wider">Starts In</span>
+<span class="text-slate-100 text-xl font-black">1d 04h 22m</span>
+</div>
+<div class="flex flex-col">
+<span class="text-slate-500 text-[10px] font-black uppercase tracking-wider">Participants</span>
+<span class="text-slate-100 text-xl font-black">1,248 / 2,000</span>
+</div>
+</div>
+</div>
+<button class="w-full bg-white/10 hover:bg-white/20 border border-white/20 py-4 rounded-2xl font-black text-slate-100 transition-all uppercase tracking-widest">
+                            ENTER TOURNAMENT
+                        </button>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-4 bg-[#1a1f26]/80 backdrop-blur-xl border border-white/10 p-2 rounded-2xl shadow-2xl z-50">
+<button class="flex items-center gap-2 px-6 py-3 bg-primary text-background-dark rounded-xl font-black transition-transform active:scale-95 shadow-[0_0_20px_rgba(0,229,255,0.4)]">
+<span class="material-symbols-outlined">add_circle</span>
+                Create Entry
+            </button>
+<div class="h-8 w-px bg-white/10 mx-2"></div>
+<button class="p-3 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">leaderboard</span>
+</button>
+<button class="p-3 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="p-3 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+</div>
+
+</body></html>
